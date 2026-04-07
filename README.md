@@ -1,4 +1,4 @@
-![header](https://capsule-render.vercel.app/api?type=waving&color=auto&height=200&section=header&text=Hello%20&fontSize=70)
+![header](https://capsule-render.vercel.app/api?type=waving&color=auto&height=200&section=header&text=SunJin%20&fontSize=70)
 Here are some ideas to get you started:
 
 - 🔭 I’m currently working on ...
