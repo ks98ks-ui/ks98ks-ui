@@ -2,9 +2,9 @@
 
 #광명융합기술 교육원 증강현실시스템과에서 배우는 예비개발자입니다.
 
-### 🎮 Game Development Engines
+# 🎮 Game Development Engines
 <img src="https://img.shields.io/badge/Unity-FFFFFF?style=for-the-badge&logo=unity&logoColor=black">
 <img src="https://img.shields.io/badge/Unreal%20Engine-0E1128?style=for-the-badge&logo=unrealengine&logoColor=white">
 
-### 🛠 Tech Stack
+# 🛠 Tech Stack
 <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white">
